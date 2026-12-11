@@ -148,6 +148,7 @@ A curated list of awesome Cheminformatics software, resources, and libraries. Mo
 * [MDTraj](https://github.com/mdtraj/mdtraj) - Analysis of molecular dynamics trajectories.
 * [cclib](https://github.com/cclib/cclib) - Parsers and algorithms for computational chemistry logfiles.
 * [ProDy](https://github.com/prody/ProDy) - A Python package for protein dynamics analysis 
+* [ColabMDA](https://github.com/paulshamrat/ColabMDA) - Resume-safe biomolecular modeling, 24-stage OpenMM molecular dynamics, hybrid ML/MM, and comparative trajectory analysis on Google Colab and local GPUs.
 
 <a id="lib-others"></a>
 ### Others

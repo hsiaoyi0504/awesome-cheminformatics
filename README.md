@@ -53,6 +53,7 @@ A curated list of awesome Cheminformatics software, resources, and libraries. Mo
 
 * [AutoDock Vina](http://vina.scripps.edu/) - Molecular docking and virtual screening.
 * [smina](https://sourceforge.net/projects/smina/) - Customized [AutoDock Vina](http://vina.scripps.edu/) to better support scoring function development and high-performance energy minimization.
+* [Forge](https://github.com/Membrsltd/forge) - Local-first desktop app (source-available, FSL-1.1) pairing local LLMs with AutoDock Vina, RDKit descriptors/structural alerts, and public databases (ChEMBL, openFDA, UniProt, ClinicalTrials.gov) to stress-test invention ideas; decision support only.
 
 <a id="app-virtual"></a>
 ### Virtual Machine

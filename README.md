@@ -47,6 +47,7 @@ A curated list of awesome Cheminformatics software, resources, and libraries. Mo
 * [MayaChemTools](http://www.mayachemtools.org/index.html) - Collection of Perl and Python scripts, modules, and classes that support day-to-day computational discovery needs.
 * [Packmol](http://m3g.iqm.unicamp.br/packmol/home.shtml) - Initial configurations for molecular dynamics simulations by packing optimization.
 * [BCL::Commons](http://meilerlab.org/index.php/bclcommons/show/b_apps_id/1)
+* [fastscan](https://github.com/crimeacs/fastscan) - High-throughput molecular fingerprint similarity join (`chemfp` FPS Tanimoto all-pairs and Taylor-Butina clustering across millions of compounds) in zero-dependency SIMD Rust with Python bindings.
 
 <a id="app-docking"></a>
 ### Docking

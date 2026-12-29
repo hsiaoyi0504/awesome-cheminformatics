@@ -133,6 +133,7 @@ A curated list of awesome Cheminformatics software, resources, and libraries. Mo
 
 * [razi](https://github.com/rvianello/razi) - Cheminformatic extension for the SQLAlchemy database.
 * [Chemical Translation Service](https://bitbucket.org/fiehnlab/fiehnlab-cts/src/master/) - Source code of the [Chemical Translation Service](https://cts.fiehnlab.ucdavis.edu/) web service.
+* [inci-comedogenic-parser](https://github.com/victorjones2027/inci-comedogenic-parser) - Zero-dependency JavaScript INCI parser and open 912-ingredient cosmetic chemistry reference dataset (comedogenic scale, Malassezia fatty-acid/ester triggers, and 1%-line threshold rules) powering [PoreLab](https://noncomedogenicchecker.com/).
 
 <a id="lib-dock"></a>
 ### Docking

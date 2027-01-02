@@ -47,6 +47,7 @@ A curated list of awesome Cheminformatics software, resources, and libraries. Mo
 * [MayaChemTools](http://www.mayachemtools.org/index.html) - Collection of Perl and Python scripts, modules, and classes that support day-to-day computational discovery needs.
 * [Packmol](http://m3g.iqm.unicamp.br/packmol/home.shtml) - Initial configurations for molecular dynamics simulations by packing optimization.
 * [BCL::Commons](http://meilerlab.org/index.php/bclcommons/show/b_apps_id/1)
+* [mossflux](https://github.com/loruorg/mossflux) - Exact similarity (Tanimoto), SMARTS substructure, exact structure and formula search over SMILES files, as a CLI and a server with REST, gRPC and MCP. Written in Rust.
 
 <a id="app-docking"></a>
 ### Docking

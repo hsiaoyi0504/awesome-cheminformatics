@@ -8,7 +8,6 @@ A curated list of awesome Cheminformatics software, resources, and libraries. Mo
 
 * [Applications](#applications)
   * [Visualization](#app-visualization)
-  * [Web Tools](#app-web)
   * [Command Line Tools](#app-cmd)
   * [Docking](#app-docking)
   * [Virtual Machine](#app-virtual)
@@ -40,11 +39,6 @@ A curated list of awesome Cheminformatics software, resources, and libraries. Mo
 * [Chimera](https://www.cgl.ucsf.edu/chimera/) - Highly extensible program for interactive molecular visualization and analysis. [Source](https://www.cgl.ucsf.edu/chimera/docs/sourcecode.html) is available.
 * [ChimeraX](https://www.cgl.ucsf.edu/chimerax/) - The next-generation molecular visualization program, following UCSF Chimera. Source is available [here](https://www.cgl.ucsf.edu/chimerax/docs/devel/conventions.html).
 * [DataWarrior](http://www.openmolecules.org/datawarrior/index.html) - A program for data Visualization and analysis which combines dynamic graphical views and interactive row filtering with chemical intelligence.
-
-<a id="app-web"></a>
-### Web Tools
-
-* [COSMolKit Tools Web](https://github.com/cosmol-studio/cosmolkit-tools-web) - [Browser tools](https://tools.cosmol.org/) for molecular depiction and chemical file conversion.
 
 <a id="app-cmd"></a>
 ### Command Line Tools
